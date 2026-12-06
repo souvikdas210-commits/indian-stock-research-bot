@@ -275,4 +275,4 @@ It is not a SEBI-registered Investment Adviser or Research Analyst and does not 
 
 All analytical outputs, valuations, indicators, and AI-generated opinions may contain inaccuracies or outdated information. Users should independently verify all information and consult a SEBI-registered professional before making investment decisions.
 
-The developer accepts no responsibility for financial losses arising from the use or interpretation of this software.
+The developer accepts no responsibility for financial losses arising from the use or interpretation of this software..
